@@ -56,4 +56,8 @@ Deepika Mishra| 2601730251
 - Add wireless monitoring.
 - Test the system on real roads and bridges.
 
+Electronics Contribution
+
+The project uses the concept of piezoelectricity, where piezoelectric sensors convert mechanical pressure and vibrations into electrical signals. These signals are used to monitor vehicle loads and detect possible structural abnormalities in roads and bridges.
+
 PIEZO-GUARD | ECE001 Project
