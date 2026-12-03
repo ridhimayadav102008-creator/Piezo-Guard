@@ -41,13 +41,13 @@ Course Code: ECE001
 Institution: K.R. Mangalam University
 Presented To: Mr. Niraj Pathak
 
-Name| Roll Number
-Ridhima Yadav| 2601730243
-Sakshi Saraswat| 2601730279
-Sonakshi Gupta| 2601730234
-Khushi Yadav| 2601730276
-Anjali Sharma| 2601730237
-Deepika Mishra| 2601730251
+Name| Roll Number|
+Ridhima Yadav 2601730243|
+Sakshi Saraswat 2601730279|
+Sonakshi Gupta 2601730234|
+Khushi Yadav 2601730276|
+Anjali Sharma 2601730237|
+Deepika Mishra 2601730251|
 
 🚀 Future Scope
 
